@@ -1,0 +1,50 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# JavaScript
+node_modules/
+dist/
+
+# Build artifacts and temporary files
+build/
+*.egg-info/
+*.tmp
+*.temp
+*.log
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
