@@ -48,3 +48,41 @@ MT5 exports commonly use broker-server time. The importer requires an explicit I
 
 ## Status
 Starter repository / architecture scaffold. Not production-ready; authentication, persistence, background jobs, and complete replay orchestration are not yet implemented.
+
+
+
+# Persiaux Trading Simulator
+
+# شبیه‌ساز معاملاتی Persiaux
+
+Persiaux یک پلتفرم آموزشی مبتنی بر وب برای بازپخش تاریخی بازار و تمرین معامله‌گری است. این پروژه امکان کار با داده‌های تاریخی، بازنمایی کندل‌ها و شبیه‌سازی معامله‌های مجازی را فراهم می‌کند.
+
+مالک پروژه: محسن مظفری‌نژاد  
+وبسایت / ایمیل: mohsen.mozafari@persiaux.com
+
+> پروژه در مرحله MVP و معماری اولیه قرار دارد و برای محیط تولید آماده نیست.
+
+## دامنهٔ اولیه MVP
+- تمرکز اولیه بر نماد XAUUSD
+- ورودی داده تاریخی از فایل CSV صادرشده توسط MetaTrader 5
+- بازپخش کندل‌های OHLC
+- بازپخش مرحله‌ای دیتاهای M1 در مراحل آتی
+- رابط کاربری آموزشی
+- معاملات مجازی، یادداشت‌ها و ژورنال معاملاتی
+
+## معماری پروژه
+- `frontend/`: برنامه React و TypeScript
+- `backend/`: سرویس FastAPI و ماژول‌های سمت سرور
+- `database/`: محل Migration و طرح پایگاه‌داده
+- `docs/`: تصمیمات فنی و قراردادهای API و داده
+
+## راه‌اندازی سریع سمت سرور
+```bash
+cd backend
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS/Linux
+source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload
